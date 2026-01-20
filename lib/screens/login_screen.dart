@@ -45,12 +45,12 @@ class _LoginScreenState extends State<LoginScreen>
         children: [
           // Top content (logo and title)
           Padding(
-            padding: const EdgeInsets.only(top: 100.0),
+            padding: const EdgeInsets.only(top: 10.0),
             child: Align(
               alignment: Alignment.topCenter,
               child: Column(
                 children: [
-                  Image.asset('assets/images/logo.png', height: 100),
+                  Image.asset('assets/icons/logo.png', height: 100),
                   const SizedBox(height: 20),
                   const Text(
                     'SCUBE',
