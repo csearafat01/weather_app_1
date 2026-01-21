@@ -11,7 +11,7 @@ class TopGrid extends StatelessWidget {
       crossAxisCount: 3,
       mainAxisSpacing: 8,
       crossAxisSpacing: 8,
-      childAspectRatio: 1.8,
+      childAspectRatio: 1.8, // Maintained aspect ratio
       children: [
         _buildTopGridItem('assets/icons/green_charge.png', '10000 kW', 'Live AC Power'),
         _buildTopGridItem('assets/icons/group4.png', '82.58 %', 'Plant Generation'),
@@ -27,11 +27,11 @@ class TopGrid extends StatelessWidget {
     return Card(
       color: Colors.white,
       elevation: 2,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
       child: Padding(
-        padding: const EdgeInsets.all(4.0),
+        padding: const EdgeInsets.all(8.0),
         child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Image.asset(iconPath, height: 24, width: 24),
             const SizedBox(width: 8),
@@ -40,12 +40,18 @@ class TopGrid extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(value,
-                      style: const TextStyle(
-                          fontWeight: FontWeight.bold, fontSize: 14)),
+                  FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(value,
+                        style: const TextStyle(
+                            fontWeight: FontWeight.bold, fontSize: 14)),
+                  ),
                   const SizedBox(height: 2),
-                  Text(label,
-                      style: const TextStyle(fontSize: 10, color: Colors.grey)),
+                  FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(label,
+                        style: const TextStyle(fontSize: 10, color: Colors.grey)),
+                  ),
                 ],
               ),
             ),

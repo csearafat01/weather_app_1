@@ -141,7 +141,7 @@ class _LoginScreenState extends State<LoginScreen>
                               borderRadius: BorderRadius.circular(10),
                             ),
                           ),
-                          child: const Text('Login'),
+                          child: const Text('Login',style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),),
                         ),
                         const SizedBox(height: 20),
                         const Row(
