@@ -14,11 +14,11 @@ class TopGrid extends StatelessWidget {
       childAspectRatio: 1.8, // Maintained aspect ratio
       children: [
         _buildTopGridItem('assets/icons/green_charge.png', '10000 kW', 'Live AC Power'),
-        _buildTopGridItem('assets/icons/group4.png', '82.58 %', 'Plant Generation'),
-        _buildTopGridItem('assets/icons/group3.png', '85.61 %', 'Live PR'),
-        _buildTopGridItem('assets/icons/group1.png', '27.58 %', 'Cumulative PR'),
-        _buildTopGridItem('assets/icons/group5.png', '10000 ৳', 'Return PV(Till Today)'),
-        _buildTopGridItem('assets/icons/group2.png', '10000 kWh', 'Total Energy'),
+        _buildTopGridItem('assets/icons/Group4.png', '82.58 %', 'Plant Generation'),
+        _buildTopGridItem('assets/icons/Group3.png', '85.61 %', 'Live PR'),
+        _buildTopGridItem('assets/icons/Group1.png', '27.58 %', 'Cumulative PR'),
+        _buildTopGridItem('assets/icons/Group5.png', '10000 ৳', 'Return PV(Till Today)'),
+        _buildTopGridItem('assets/icons/Group2.png', '10000 kWh', 'Total Energy'),
       ],
     );
   }

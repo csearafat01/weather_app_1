@@ -6,7 +6,7 @@ class ModuleInfoCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.all(16.0),
+      padding: const EdgeInsets.all(8.0),
       child: Column(
         children: [
           Container(
@@ -23,10 +23,10 @@ class ModuleInfoCard extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Image.asset('assets/icons/solar-cell.png', height: 24, width: 24),
-                  const SizedBox(width: 8),
+                  const SizedBox(width: 4),
                   const Text(
-                    'Total Num of PV Module : 6372 pcs. (585 Wp each)',
-                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 12),
+                    'Total Num of PV Module : 6372 pcs.(585 Wp each)',
+                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 11),
                   ),
                 ],
               ),
@@ -77,10 +77,10 @@ class ModuleInfoCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Text(label, style: const TextStyle(fontSize: 10, color: Colors.grey)),
+                Text(label, style: const TextStyle(fontSize: 8, color: Colors.grey)),
                 Text(
                   value,
-                  style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 12),
+                  style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 10),
                 ),
               ],
             ),

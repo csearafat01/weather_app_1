@@ -103,7 +103,7 @@ class _WeatherCardState extends State<WeatherCard> {
                       Expanded(
                         child: Padding(
                           padding: const EdgeInsets.symmetric(
-                              horizontal: 12, vertical: 12), // Reduced padding
+                              horizontal: 10, vertical: 10), // Reduced padding
                           child: Row(
                             mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
@@ -124,7 +124,7 @@ class _WeatherCardState extends State<WeatherCard> {
                                     style: TextStyle(
                                         fontSize: 9, color: Colors.white70),
                                   ),
-                                  const SizedBox(height: 12),
+                                  const SizedBox(height: 10),
                                   Text(
                                     data['irradiation'],
                                     style: const TextStyle(
@@ -176,7 +176,7 @@ class _WeatherCardState extends State<WeatherCard> {
                               style: const TextStyle(
                                 fontSize: 24, // Reduced font size
                                 fontWeight: FontWeight.bold,
-                                color: Color(0xFF0095FF),
+                                //color: Color(0xFF0095FF),
                               ),
                             ),
                             const SizedBox(height: 4),

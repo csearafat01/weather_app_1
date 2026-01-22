@@ -45,7 +45,7 @@ class _LoginScreenState extends State<LoginScreen>
         children: [
           // Top content (logo and title)
           Padding(
-            padding: const EdgeInsets.only(top: 10.0),
+            padding: const EdgeInsets.only(top: 80.0),
             child: Align(
               alignment: Alignment.topCenter,
               child: Column(
